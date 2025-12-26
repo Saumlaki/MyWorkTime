@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cmi:CommandInterface xmlns:cmi="http://g5.1c.ru/v8/dt/cmi">
+  <commandsVisibility>
+    <visibilityFragments>
+      <command>Document.Задача.StandardCommand.OpenList</command>
+      <visible/>
+    </visibilityFragments>
+  </commandsVisibility>
+  <commandsOrder>
+    <orderFragments>
+      <group>NavigationPanelOrdinary</group>
+      <commands>Catalog.СтатусыВыполнения.StandardCommand.OpenList</commands>
+      <commands>Catalog.СтатусыОплаты.StandardCommand.OpenList</commands>
+      <commands>Catalog.СтатусыСрочности.StandardCommand.OpenList</commands>
+      <commands>Catalog.ВидыВремени.StandardCommand.OpenList</commands>
+      <commands>Document.Задача.StandardCommand.OpenList</commands>
+    </orderFragments>
+  </commandsOrder>
+</cmi:CommandInterface>

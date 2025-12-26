@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="10a2790a-43b5-40a4-b782-1c08c95832bb">
+  <producedTypes>
+    <objectType typeId="4160a3a9-1b8f-4020-8083-221c3613e47a" valueTypeId="e9926815-e775-4f37-bdea-07af385284ed"/>
+    <refType typeId="a618afad-60ad-41bd-a977-3e7520455cee" valueTypeId="cb32b38e-f91c-45f0-87bb-c3b18d730b82"/>
+    <selectionType typeId="de7672b9-d3e6-41f4-83a6-293b3b217dad" valueTypeId="29eac113-f28f-42f8-b1c9-abf3fe796018"/>
+    <listType typeId="1561ee37-25f2-4291-bcd5-7797abd1d433" valueTypeId="011c1b73-0073-4ca8-bc56-4a882b588656"/>
+    <managerType typeId="2e7aacc6-9fff-4ae5-a313-f6228e8e1180" valueTypeId="e26505d9-98bc-4fd9-a6f8-e15f855e09ef"/>
+  </producedTypes>
+  <name>Заказчики</name>
+  <synonym>
+    <key>ru</key>
+    <value>Заказчики</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Заказчики.StandardAttribute.Description</inputByString>
+  <searchStringModeOnInputByString>AnyPart</searchStringModeOnInputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="a0d7d048-e596-42aa-bffb-7626e4c674d1">
+    <name>Префикс</name>
+    <synonym>
+      <key>ru</key>
+      <value>Префикс</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>2</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillChecking>ShowError</fillChecking>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="27a5a755-3e4e-48fd-b027-bce9477d30fe">
+    <name>ДнейДляПовторнойпроверки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Дней для повторнойпроверки</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>2</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="bbe24b34-55f3-4e83-a359-bfa9c535ae93">
+    <name>СтоимостьЧаса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Стоимость часа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="2d44918d-ef70-4ff1-aea8-40a6cfdc504e">
+    <producedTypes>
+      <objectType typeId="09df25ea-0f27-40ad-a75f-690053f7f53f" valueTypeId="f70e82b6-3761-41ec-b980-9d9c669d791c"/>
+      <rowType typeId="a69392a5-13d0-4b20-862e-31f21411d19a" valueTypeId="c37136f5-255a-4f70-8da8-3c85c08722e0"/>
+    </producedTypes>
+    <name>Пароли</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пароли</value>
+    </synonym>
+    <attributes uuid="789784bd-b2c2-49e8-a903-37157110a0e7">
+      <name>Сайт</name>
+      <synonym>
+        <key>ru</key>
+        <value>Сайт</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="7adf9a49-97f8-4044-a91e-91420eaceccf">
+      <name>Логин</name>
+      <synonym>
+        <key>ru</key>
+        <value>Логин</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="272c8286-db37-4c24-9c05-ec4b1f9f0631">
+      <name>Пароль</name>
+      <synonym>
+        <key>ru</key>
+        <value>Пароль</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>50</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="16c53626-8d13-4eec-a4ee-9416352d1fbb">
+      <name>Комментарий</name>
+      <synonym>
+        <key>ru</key>
+        <value>Комментарий</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers/>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
+</mdclass:Catalog>

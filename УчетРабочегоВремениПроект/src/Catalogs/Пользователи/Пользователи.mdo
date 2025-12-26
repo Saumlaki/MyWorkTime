@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="49354eff-dccb-42d4-b91e-390b3ba43370">
+  <producedTypes>
+    <objectType typeId="adb8e1f1-f72a-4bcb-8330-28c1f7626032" valueTypeId="5f9ddd6b-820d-4372-9296-15bc1e4040ed"/>
+    <refType typeId="cfc69fd4-0eb9-429f-99b8-9dc2f8041cb6" valueTypeId="7930b1ec-2e15-433f-899a-60483816e6c1"/>
+    <selectionType typeId="212fdcf3-d430-4bb7-b058-d140eb6cf7e6" valueTypeId="67b0fb22-3e4d-4875-9bd3-86dd67074141"/>
+    <listType typeId="9db1bb03-ed52-432e-989e-aa963371decf" valueTypeId="3b803c2e-22ef-4fda-9171-41a068f74953"/>
+    <managerType typeId="e919d94b-78fd-4b11-8ecd-23ce18a9b071" valueTypeId="59fff17e-d608-46a0-b972-b034b59b13a3"/>
+  </producedTypes>
+  <name>Пользователи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Пользователи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Пользователи.StandardAttribute.Description</inputByString>
+  <inputByString>Catalog.Пользователи.StandardAttribute.Code</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="94aecf9f-b934-4d40-8e3a-ef0f15dda713">
+  <producedTypes>
+    <selectionType typeId="f0b87791-8b8e-4a86-ace1-3ae3702b6fe5" valueTypeId="7c0990dd-5b9b-4bce-8d08-23860ff86d3b"/>
+    <listType typeId="d93639e0-89c4-4f73-a4fe-4e0675435c05" valueTypeId="8cc104a4-bc74-4644-a0ff-4c0b5c3b37b1"/>
+    <managerType typeId="e557a2a3-e414-4551-807b-1e56753dd103" valueTypeId="0d2c7395-c7a7-42d6-842a-c8e7714036ca"/>
+    <recordSetType typeId="76b5bf78-96f4-40cd-afa1-e42d8efdc34c" valueTypeId="945463c4-be81-4028-a195-568ef3ccf67b"/>
+    <recordKeyType typeId="5dc119e2-2273-4dff-95e0-3e16c0f03831" valueTypeId="6349dfeb-95e8-4e60-97da-c4790be2d1a7"/>
+    <recordType typeId="6d3ca696-562f-488d-81b7-9f046058398b" valueTypeId="aa74dc8f-31eb-41c0-a5fc-3b12604ec4a4"/>
+    <recordManagerType typeId="5772503e-3d6e-45a8-bdf7-fa1b81bf7f07" valueTypeId="bebc1322-6649-441e-b989-7866de5a42f4"/>
+  </producedTypes>
+  <name>СообщенияЧата</name>
+  <synonym>
+    <key>ru</key>
+    <value>Сообщения чата</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <attributes uuid="a3d584f5-340b-48d9-b1a8-14124b28c888">
+    <name>Сообщение</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сообщение</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <dimensions uuid="d5c0e920-8b12-4b45-ba8f-e16e71c2a67d">
+    <name>Отправитель</name>
+    <synonym>
+      <key>ru</key>
+      <value>Отправитель</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Пользователи</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

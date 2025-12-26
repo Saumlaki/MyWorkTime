@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="fb365a4a-4a2a-4e35-93b8-bd3190b8d615">
+  <producedTypes>
+    <selectionType typeId="ebdbc1f5-1ad4-4bb4-94c5-392d927dfb7c" valueTypeId="b4a67c47-b4b6-45d0-9559-2821a70be78d"/>
+    <listType typeId="1e67e6b6-0971-46c3-9c84-d8d7f7da284f" valueTypeId="702e08b3-70be-4272-9fba-629540e5af6f"/>
+    <managerType typeId="2e577385-b29f-4b4d-98dc-856964bf1927" valueTypeId="80590ef6-6e73-4f18-816b-02dfa99e391e"/>
+    <recordSetType typeId="49ed6e0a-ecc3-4c6e-a98c-0e742eec1d53" valueTypeId="413a1fa8-dcff-4550-8b60-a44f84521d09"/>
+    <recordKeyType typeId="68bf2e59-9bf0-4cff-9aea-92592a565da8" valueTypeId="02586eb1-2c91-4545-9288-3a2cd49f72ae"/>
+    <recordType typeId="b4cc92c3-7bef-48ce-85ae-7b7c56893fbf" valueTypeId="624196ec-8678-4d0c-98a9-387072f8486c"/>
+    <recordManagerType typeId="2e078eb7-f35a-4fa6-8593-fbf36cb7ab77" valueTypeId="a377bcd7-962c-4186-8f64-9bf117b64631"/>
+  </producedTypes>
+  <name>СобытияПоЗадачам</name>
+  <synonym>
+    <key>ru</key>
+    <value>События по задачам</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Day</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <attributes uuid="5b19f3b8-629f-4783-b638-40fc64d9d5d6">
+    <name>Результат</name>
+    <synonym>
+      <key>ru</key>
+      <value>Результат</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers/>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+  </attributes>
+  <dimensions uuid="440d76fe-df6b-4354-bc27-48e655151dd4">
+    <name>Задача</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задача</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.Задача</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="76ca00b2-124c-4daa-90e9-af00db2113cd">
+    <name>ВидСобытияПоЗадаче</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид события по задаче</value>
+    </synonym>
+    <type>
+      <types>EnumRef.ВидыСобытийПоЗадачам</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

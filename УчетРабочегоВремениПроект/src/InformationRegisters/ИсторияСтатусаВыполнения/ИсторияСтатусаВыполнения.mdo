@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="16fb9ce9-466d-4695-9c61-cc99410617ec">
+  <producedTypes>
+    <selectionType typeId="9037de32-3884-4122-8072-b6ecb1e281c6" valueTypeId="ae8c8690-e0a8-4081-a3b7-859e80d6fc22"/>
+    <listType typeId="0968acaa-f847-4c77-9a86-777e586717eb" valueTypeId="9a6607a3-0ede-4420-bbbd-ffdc7831eacc"/>
+    <managerType typeId="5965b21c-fd64-4b90-bb39-2279fa565155" valueTypeId="ef2e91fc-834e-49fb-9ca6-c94a03f26ac7"/>
+    <recordSetType typeId="10dc97ac-02e5-4d92-9374-071e404aa710" valueTypeId="29ec5a86-7be5-42ce-95a0-d18e3b706fc3"/>
+    <recordKeyType typeId="46157d86-7033-4eb2-98fe-d0e5619ec22d" valueTypeId="227f588a-7317-44cd-bd9c-6f5531f25f38"/>
+    <recordType typeId="0e3c4b2e-6a15-4ac4-9902-e4701bf469f7" valueTypeId="67c5ceda-872b-4328-848f-6d121ce6ac33"/>
+    <recordManagerType typeId="ad596adf-3bda-4ba2-a490-c94d08449301" valueTypeId="cfedc1f8-6876-4794-9cbf-76e29763dc81"/>
+  </producedTypes>
+  <name>ИсторияСтатусаВыполнения</name>
+  <synonym>
+    <key>ru</key>
+    <value>История статуса выполнения</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>Second</informationRegisterPeriodicity>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <dimensions uuid="3414fdb8-74d5-45cc-8603-7a93287a4305">
+    <name>Задача</name>
+    <synonym>
+      <key>ru</key>
+      <value>Задача</value>
+    </synonym>
+    <type>
+      <types>DocumentRef.Задача</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="be6318c2-5b7e-4fbb-8f2c-44f9489a3bf7">
+    <name>СтатусыВыполнения</name>
+    <synonym>
+      <key>ru</key>
+      <value>Статусы выполнения</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.СтатусыВыполнения</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <denyIncompleteValues>true</denyIncompleteValues>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillFromFillingValue>true</fillFromFillingValue>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <master>true</master>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="6d4258a1-5c10-4c7d-9437-91f05e25d1bc">
+  <name>УчетРабочегоВремени</name>
+  <synonym>
+    <key>ru</key>
+    <value>Учет рабочего времени</value>
+  </synonym>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="35986a2b-56df-484f-ba64-324733b74aa6"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="341af481-6d5b-43ae-87e4-5a1f28455dfa"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="541b928b-9d4a-418c-8eca-76fde7d749cd"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="4a8d3813-e171-4881-b014-779da83d29cb"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="6d4a6ce9-671c-4f21-8ab3-756ed948f576"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="f12bc746-9639-420f-b697-0b85e42c07f4"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="94fbb026-ac1a-4d56-bd7d-2214fe4cdbfa"/>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.Администратор</defaultRoles>
+  <usedMobileApplicationFunctionalities>
+    <functionality>
+      <use>true</use>
+    </functionality>
+    <functionality>
+      <functionality>OSBackup</functionality>
+      <use>true</use>
+    </functionality>
+  </usedMobileApplicationFunctionalities>
+  <clientApplicationWindowsOpenVariant>OpenDataInDialogs</clientApplicationWindowsOpenVariant>
+  <caption>
+    <key>ru</key>
+    <value>Учет рабочего времени</value>
+  </caption>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <objectAutonumerationMode>NotAutoFree</objectAutonumerationMode>
+  <modalityUseMode>DontUse</modalityUseMode>
+  <synchronousPlatformExtensionAndAddInCallUseMode>DontUse</synchronousPlatformExtensionAndAddInCallUseMode>
+  <interfaceCompatibilityMode>Version8_5</interfaceCompatibilityMode>
+  <compatibilityMode>8.5.1</compatibilityMode>
+  <languages uuid="905c3de3-1cb8-4edf-8fb2-bb6e88047712">
+    <name>Русский</name>
+    <synonym>
+      <key>ru</key>
+      <value>Русский</value>
+    </synonym>
+    <languageCode>ru</languageCode>
+  </languages>
+  <subsystems>Subsystem.Настройки</subsystems>
+  <commonPictures>CommonPicture.ВыборЦвета</commonPictures>
+  <commonPictures>CommonPicture.Гистограмма</commonPictures>
+  <commonPictures>CommonPicture.Задачи</commonPictures>
+  <commonPictures>CommonPicture.ОбщаяКартинка1</commonPictures>
+  <commonPictures>CommonPicture.ОбщаяКартинка2</commonPictures>
+  <commonPictures>CommonPicture.ОбщаяКартинка3</commonPictures>
+  <commonPictures>CommonPicture.Таймер</commonPictures>
+  <sessionParameters>SessionParameter.ТекущийПользователь</sessionParameters>
+  <roles>Role.Администратор</roles>
+  <commonModules>CommonModule.Время</commonModules>
+  <commonModules>CommonModule.ОбщегоНазначенияВызовСервера</commonModules>
+  <commonModules>CommonModule.ЧатПоЗадачам</commonModules>
+  <commonForms>CommonForm.РабочийСтол</commonForms>
+  <catalogs>Catalog.ВидыВремени</catalogs>
+  <catalogs>Catalog.Заказчики</catalogs>
+  <catalogs>Catalog.КонтактныеЛицаЗаказчиков</catalogs>
+  <catalogs>Catalog.Пользователи</catalogs>
+  <catalogs>Catalog.СтатусыВыполнения</catalogs>
+  <catalogs>Catalog.СтатусыОплаты</catalogs>
+  <catalogs>Catalog.СтатусыСрочности</catalogs>
+  <documents>Document.Задача</documents>
+  <enums>Enum.ВидыСобытийПоЗадачам</enums>
+  <informationRegisters>InformationRegister.ЗатраченноеВремя</informationRegisters>
+  <informationRegisters>InformationRegister.ИсторияСтатусаВыполнения</informationRegisters>
+  <informationRegisters>InformationRegister.СобытияПоЗадачам</informationRegisters>
+  <informationRegisters>InformationRegister.СообщенияЧата</informationRegisters>
+</mdclass:Configuration>

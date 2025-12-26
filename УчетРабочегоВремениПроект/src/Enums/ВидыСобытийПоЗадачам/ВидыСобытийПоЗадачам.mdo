@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dda18f5d-130c-45e3-b371-fb073bd5f24a">
+  <producedTypes>
+    <refType typeId="b86f9823-767a-4237-8463-b03cf6e20a37" valueTypeId="4f748c5b-db36-47a3-846a-4826b6be5dbc"/>
+    <listType typeId="2ba8a5a8-eb2a-4d98-a98f-d0178a3e1620" valueTypeId="a337a117-b5c4-40a9-b856-70831a44635f"/>
+    <managerType typeId="92f0a75a-94aa-4c2b-b270-7bdf25e08b7d" valueTypeId="e2c71021-ec4e-440c-abed-4e22f0d51b44"/>
+  </producedTypes>
+  <name>ВидыСобытийПоЗадачам</name>
+  <synonym>
+    <key>ru</key>
+    <value>Виды событий по задачам</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="03d0814c-6ed3-4e90-bb24-5342131358e6">
+    <name>ПовторнаяПроверка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Повторная проверка</value>
+    </synonym>
+    <color xsi:type="core:ColorDef">
+      <green>255</green>
+    </color>
+  </enumValues>
+</mdclass:Enum>
